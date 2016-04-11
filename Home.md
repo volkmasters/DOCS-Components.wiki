@@ -1,6 +1,7 @@
 # mspPayMaster
 Метод приема платежей через PayMaster для [miniShop2](https://modstore.pro/packages/ecommerce/minishop2) с виджетом способов оплаты.
-[![](https://file.modx.pro/files/f/a/a/faab74c3f06c69a3e03936160e6534b4.png)](https://file.modx.pro/files/f/a/a/faab74c3f06c69a3e03936160e6534b4.png)
+[![](https://file.modx.pro/files/6/f/8/6f839744ca6a22bbc87013f788a0b83c.jpg)](https://file.modx.pro/files/6/f/8/6f839744ca6a22bbc87013f788a0b83c.jpg)
+
 Для того, чтобы принимать платежи с помощью PayMaster, нужно сначала [заключить договор с этой системой](http://info.paymaster.ru)
 
 # Инструкция
