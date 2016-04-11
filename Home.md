@@ -1,6 +1,6 @@
 # mspPayMaster
-Метод приема платежей через PayMaster для [miniShop2](https://modstore.pro/packages/ecommerce/minishop2).
-
+Метод приема платежей через PayMaster для [miniShop2](https://modstore.pro/packages/ecommerce/minishop2) с виджетом способов оплаты.
+[![](https://file.modx.pro/files/f/a/a/faab74c3f06c69a3e03936160e6534b4.png)](https://file.modx.pro/files/f/a/a/faab74c3f06c69a3e03936160e6534b4.png)
 Для того, чтобы принимать платежи с помощью PayMaster, нужно сначала [заключить договор с этой системой](http://info.paymaster.ru)
 
 # Инструкция
@@ -28,7 +28,7 @@
 [![](https://file.modx.pro/files/f/4/1/f4122831cda1d0c2f0684a0364bd2a8f.jpg)](https://file.modx.pro/files/f/4/1/f4122831cda1d0c2f0684a0364bd2a8f.jpg)
 [![](https://file.modx.pro/files/b/e/7/be7b4e2775166bf8289625a30820afb8s.jpg)](https://file.modx.pro/files/b/e/7/be7b4e2775166bf8289625a30820afb8.jpg)
 
-7.1 Индификатор магазина, который дается в панеле управления PayMaster в настройках сайта.
+7.1 Индефикатор магазина, который дается в панеле управления PayMaster в настройках сайта.
 7.2 Секретный ключ, который мы задавали в ручную в пункте 4.
 7.3 Страница отказа от оплаты и страница успешной оплаты, нужно вписать ID ресурсов, созданных вручную с нужным вам текстом и оформлением.
 7.4 ID Платежных систем задан по умолчанию в формате название:ключ. Если какие-то способы оплаты не работают, нужно уточнить ID этих платежных систем в тех. поддержке PayMaster.
